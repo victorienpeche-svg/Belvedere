@@ -1,108 +1,284 @@
 {
- "genere_le": "10/12/2026 20:23 UTC",
+ "genere_le": "11/12/2026 21:32 UTC",
  "articles": [
   {
-   "t": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
-   "s": "Cette date serait retenue si aucune question prioritaire de constitutionnalité (QPC) n’est transmise au Conseil constitutionnel la semaine prochaine à l’issue de l’audience spécifique, a indiqué la Cour, jeudi, dans un communiqué.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
+   "t": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
+   "s": "Quatre motions de censure, annoncées séparément par les socialistes, d’un côté, et les « insoumis », écologistes et communistes, de l’autre, doivent être examinées lundi. Elles ne pourront pas être adoptées sans les voix du RN, qui ne devrait pas les voter.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
-   "s": "L’eurodéputée LFI a été condamnée, le 30 novembre, par le tribunal correctionnel de Paris, en raison d’un tweet, supprimé par la suite, citant l’auteur japonais d’un attentat meurtrier en Israël.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
+   "t": "EN DIRECT : en déplacement aux Antilles, Emmanuel Macron annonce de nouveaux moyens policiers et douaniers pour lutter contre le narcotrafic",
+   "s": "Le chef de l’Etat est arrivé vendredi en Martinique, première étape d’une tournée de trois jours aux Antilles, qui le conduira également à la Guadeloupe et à Saint-Martin.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-en-deplacement-aux-antilles-emmanuel-macron-doit-prononcer-un-discours_6819389_823448.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "A Mayotte, en proie à une flambée de violences, les limites d’une politique tout-sécuritaire",
-   "s": "Alors que l’archipel a été secoué par la mort de trois adolescents ces dernières semaines et que Marine Le Pen va effectuer un déplacement du 12 au 14 décembre, élus, parents et enseignants alertent sur la nécessité d’investir sur l’éducation, l’insertion, l’aide à la parentalité.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/10/a-mayotte-en-proie-a-une-flambee-de-violences-les-limites-d-une-politique-tout-securitaire_6820379_823448.html",
+   "t": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+   "s": "Les 27 dirigeants européens mènent des tractations budgétaires difficiles, avec dans toutes les têtes la possible victoire de l’extrême droite en France au printemps prochain.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
-   "s": "Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément à sa promesse de campagne.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
+   "t": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
+   "s": "La plus haute juridiction administrative a examiné, vendredi 11 décembre, des recours déposés par l’UNSA-Fonction publique contre une réforme actée en 2025 par le gouvernement de François Bayrou. Le rapporteur public a conclu au rejet des requêtes.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "Présidentielle 2027 : Marine Le Pen temporise sur l’organisation de son référendum constitutionnel",
-   "s": "La candidate du Rassemblement national n’est plus certaine de vouloir organiser son référendum contre l’immigration en même temps que le premier tour des élections législatives en cas d’accession à l’Elysée le 2 mai 2027, comme elle l’envisage pourtant depuis des mois.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/10/presidentielle-2027-marine-le-pen-temporise-sur-l-organisation-de-son-referendum-constitutionnel_6820370_823448.html",
+   "t": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
+   "s": "Plusieurs élus franciliens pourraient également être concernés par l’enquête sur des soupçons d’emplois fictifs à la RATP, selon une source proche du dossier.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, veut incarner « un projet qui porte la liberté comme source émancipatrice »",
-   "s": "Le candidat Nouvelle Energie est l’invité de « L’Heure de vérité ». Il devrait clarifier ses intentions sur la suppression de 400 000 postes de fonctionnaires, l’augmentation de l’âge de départ à la retraite ou encore l’abrogation de la carte scolaire.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
+   "t": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
+   "s": "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires. Les élus refusent de conclure la négociation en 2026, comme prévu initialement.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "Le futur budget européen contraint par les élections nationales",
-   "s": "A la demande du premier ministre espagnol déchu, Pedro Sanchez, le président du Conseil a repoussé les négociations concernant ce budget, mettant en porte-à-faux le président français Emmanuel Macron, qui voulait un accord avant la fin de l’année 2026 pour éviter les interférences avec les élections françaises.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/10/le-futur-budget-europeen-pris-en-otage-par-les-elections-nationales_6820388_3210.html",
+   "t": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+   "s": "Les 27 dirigeants européens mènent des tractations budgétaires difficiles, avec dans toutes les têtes la possible victoire de l’extrême droite en France au printemps prochain.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
    "cat": "International",
    "zone": "int"
   },
   {
-   "t": "EN DIRECT, guerre en Ukraine : un pont touché à Kiev lors d’une attaque russe",
-   "s": "« Un impact a été signalé sur le pont du Sud. L’attaque contre la capitale se poursuit », a annoncé le maire de la ville, Vitali Klitschko.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html",
+   "t": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+   "s": "L’équipe de France féminine de football, qui ne parvient pas à dépasser les quarts de finale depuis plusieurs éditions, a été fixée sur son sort, vendredi 11 décembre, à Rio de Janeiro. Elles seront les favorites du groupe F du Mondial, qui se déroulera à l’été 2027 au Brésil.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
    "cat": "International",
    "zone": "int"
   },
   {
-   "t": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
-   "s": "Les trains Oxygène sont les successeurs des vieux Corail hors d’âge, qui peinent à réaliser leurs services actuels sur les liaisons Intercités Paris-Clermont et Paris-Orléans-Limoges-Toulouse. Initialement prévus pour 2023, ils devraient être homologués pour l’été 2027.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
+   "t": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+   "s": "Un général de brigade et deux officiers d’active figurent parmi les quatre morts de l’attentat commis vendredi 11 décembre. Le service de sécurité d’Ukraine attribue cet attentat à la Russie.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
    "cat": "International",
    "zone": "int"
   },
   {
-   "t": "Vladimir Poutine feint de répliquer à l’Europe : « Il ne faut pas nous traiter comme des citoyens de seconde zone »",
-   "s": "Lors de sa traditionnelle mise en scène télévisée de fin d’année, le chef du Kremlin a réagi aux propos qu’auraient prétendument tenus Emmanuel Macron et Andy Burnham sur la Russie. Faisant fi des démentis de Paris et de Londres, il en a profité pour faire passer aux Russes le message que l’Europe est l’obstacle à la paix.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/10/vladimir-poutine-feint-de-repliquer-a-l-europe-il-ne-faut-pas-nous-traiter-comme-des-citoyens-de-seconde-zone_6820381_3210.html",
+   "t": "Avec « Que sait-on des migrations ? », un collectif de chercheurs entend rappeler les faits dans le débat sur l’immigration",
+   "s": "Au cœur d’incessants débats, particulièrement à l’approche de l’élection présidentielle de 2027, l’immigration est l’objet de nombreuses idées reçues déconstruites par 53 chercheurs qui s’appuient sur les sciences sociales dans un ouvrage salutaire.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/11/avec-que-sait-on-des-migrations-un-collectif-de-chercheurs-entend-rappeler-les-faits-dans-le-debat-sur-l-immigration_6820757_3232.html",
    "cat": "International",
    "zone": "int"
   },
   {
-   "t": "En Espagne, les tensions autour de la passation de pouvoir bousculent l’agenda européen",
-   "s": "Alors que le conservateur Alberto Nuñez Feijoo négocie avec l’extrême droite les conditions de son arrivée au pouvoir, les relations entre le Parti populaire et le gouvernement socialiste sortant s’enveniment.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/10/en-espagne-les-tensions-autour-de-la-passation-de-pouvoir-bousculent-l-agenda-europeen_6820380_3210.html",
+   "t": "« A Lisbonne, les nouvelles générations consacrent 80 % de leurs revenus à la location » : le Portugal englué dans la crise du logement",
+   "s": "Le pays, où les prix de l’immobilier ont connu une hausse de 180 % entre 2015 et 2025, est l’un des Etats européens les plus durement frappés par la pénurie d’habitations abordables. Une loi favorisant les propriétaires, examinée au Parlement, concentre les colères et les peurs, et une nouvelle manifestation est prévue samedi 12 décembre.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/a-lisbonne-les-nouvelles-generations-consacrent-80-de-leurs-revenus-a-la-location-le-portugal-englue-dans-la-crise-du-logement_6820756_3210.html",
    "cat": "International",
    "zone": "int"
   },
   {
-   "t": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
-   "s": "Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément à sa promesse de campagne.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
+   "t": "Face à la Chine, l’Europe peine à faire entendre ses doléances, malgré ses efforts diplomatiques",
+   "s": "En une semaine, le premier ministre polonais, Donald Tusk, et les chefs de la diplomatie allemand et français se sont rendus à Pékin pour plaider la cause européenne au sujet de la menace russe et de la pression des exportations chinoises sur l’industrie du Vieux Continent. Ils préparent aussi des mesures de protection pour limiter la déferlante de produits chinois.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
    "cat": "International",
    "zone": "int"
   },
   {
-   "t": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
-   "s": "Les trains Oxygène sont les successeurs des vieux Corail hors d’âge, qui peinent à réaliser leurs services actuels sur les liaisons Intercités Paris-Clermont et Paris-Orléans-Limoges-Toulouse. Initialement prévus pour 2023, ils devraient être homologués pour l’été 2027.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
+   "t": "La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris",
+   "s": "L’estampe, qui est devenue l’une des images les plus emblématiques et célèbres de l’histoire de l’art, était estimée entre 500 000 et 600 000 euros.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html",
    "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Le vapotage bientôt taxé dans toute l’Europe",
+   "s": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici 2040, dans le cadre d’un plan de lutte contre le cancer.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
+   "s": "La plus haute juridiction administrative a examiné, vendredi 11 décembre, des recours déposés par l’UNSA-Fonction publique contre une réforme actée en 2025 par le gouvernement de François Bayrou. Le rapporteur public a conclu au rejet des requêtes.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
+   "s": "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires. Les élus refusent de conclure la négociation en 2026, comme prévu initialement.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
+   "s": "Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution du terminal du port autonome de la capitale.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "A l’ESAT Bastille, des travailleurs handicapés mènent leur première grève : « On fait 35 heures mais on dépend des allocations »",
+   "s": "Le droit de grève n’existe que depuis 2024 dans les établissements et services d’accompagnement par le travail, dont les 125 000 travailleurs gagnent moins que le smic.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Le vapotage bientôt taxé dans toute l’Europe",
+   "s": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici 2040, dans le cadre d’un plan de lutte contre le cancer.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
+   "s": "Plusieurs élus franciliens pourraient également être concernés par l’enquête sur des soupçons d’emplois fictifs à la RATP, selon une source proche du dossier.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "Elections professionnelles dans l’éducation nationale : des positions confortées et une participation en hausse",
+   "s": "Publiés par le ministère vendredi 11 décembre, les résultats montrent une stabilité globale. Toujours largement en tête, la FSU s’affaisse légèrement, tandis que l’UNSA connaît une légère progression.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/11/elections-professionnelles-dans-l-education-nationale-des-positions-confortees-et-une-participation-en-hausse_6820764_3224.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
+   "s": "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires. Les élus refusent de conclure la négociation en 2026, comme prévu initialement.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "« A Lisbonne, les nouvelles générations consacrent 80 % de leurs revenus à la location » : le Portugal englué dans la crise du logement",
+   "s": "Le pays, où les prix de l’immobilier ont connu une hausse de 180 % entre 2015 et 2025, est l’un des Etats européens les plus durement frappés par la pénurie d’habitations abordables. Une loi favorisant les propriétaires, examinée au Parlement, concentre les colères et les peurs, et une nouvelle manifestation est prévue samedi 12 décembre.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/a-lisbonne-les-nouvelles-generations-consacrent-80-de-leurs-revenus-a-la-location-le-portugal-englue-dans-la-crise-du-logement_6820756_3210.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "Le maire de Marseille, Benoît Payan, entendu par la gendarmerie après une plainte pour « acte d’intimidation à l’égard d’un élu » varois",
+   "s": "L’affaire met en lumière les tensions entre élus locaux autour de la gouvernance de l’eau et les rivalités politiques entre Marseille et les communes voisines.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-marseille-benoit-payan-entendu-par-la-gendarmerie-apres-une-plainte-pour-acte-d-intimidation-a-l-egard-d-un-elu-varois_6820754_823448.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+   "s": "L’équipe de France féminine de football, qui ne parvient pas à dépasser les quarts de finale depuis plusieurs éditions, a été fixée sur son sort, vendredi 11 décembre, à Rio de Janeiro. Elles seront les favorites du groupe F du Mondial, qui se déroulera à l’été 2027 au Brésil.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "Football : l’ancien capitaine des Bleus Hugo Lloris, champion du monde en 2018, prend sa retraite",
+   "s": "Le gardien de but français mettra un terme à sa carrière professionnelle à l’issue de son contrat avec le Los Angeles FC, où il évolue depuis décembre 2023.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/11/football-l-ancien-capitaine-des-bleus-hugo-lloris-champion-du-monde-en-2018-prend-sa-retraite_6820768_3242.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "Droits TV de la Ligue 1 : « Il faut espérer que les 300 millions d’euros obtenus permettront au football professionnel français de sortir la tête de l’eau »",
+   "s": "Dans une tribune au « Monde », Michel Savin, qui fut le rapporteur de la mission d’information du Sénat sur la « financiarisation du football », voit dans l’enveloppe que versera BeIN Sports en échange de la diffusion des matchs du championnat de France une première étape vers la nécessaire réforme du football français et de sa gouvernance.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/11/droits-tv-de-la-ligue-1-il-faut-esperer-que-les-300-millions-d-euros-obtenus-permettront-au-football-professionnel-francais-de-sortir-la-tete-de-l-eau_6820661_3232.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "En montagne, le défi d’apprendre aux jeunes à faire demi-tour, à l’heure d’une course aux exploits parfois mortelle",
+   "s": "A la suite d’une série d’accidents ayant coûté la vie à de jeunes pratiquants d’alpinisme et de sports extrêmes, le maire (divers centre) de Chamonix, en Haute-Savoie, François-Xavier Laffin, a fait de l’éducation au renoncement une priorité, alors que se déroule, vendredi, la Journée internationale de la montagne.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/11/en-montagne-le-defi-d-apprendre-aux-jeunes-a-faire-demi-tour-a-l-heure-d-une-course-aux-exploits-parfois-mortelle_6820654_3242.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "Affaire Saint-Genès : pourquoi l’ancien instituteur a été condamné à vingt ans de prison",
+   "s": "Jeudi 10 décembre, la cour criminelle de Gironde a assorti la peine de Gilles Delignac, jugé pour une série de violences sexuelles, dont des viols, d’une période de sûreté des deux tiers, comme l’avait requis l’avocate générale la veille.",
+   "m": "Thu, 10 Dec 2026",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-pourquoi-l-ex-instituteur-a-ete-condamne-a-vingt-ans-de-prison_6820393_3224.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "A 21 ans, l’Ouzbek Javokhir Sindarov devient champion du monde d’échecs",
+   "s": "Le joueur a battu le tenant du titre, l’Indien Gukesh Dommaraju, jeudi 10 décembre, avec deux points d’avance, une partie avant la fin du match.",
+   "m": "Thu, 10 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/10/a-21-ans-l-ouzbek-javokhir-sindarov-devient-champion-du-monde-d-echecs_6820392_3242.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+   "s": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion de l’eau.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "En Bretagne, la contamination d’écoles au radon pousse parents et personnel éducatif à demander des comptes",
+   "s": "Le gaz radioactif, très présent dans les sols de la région, dépasse le seuil d’alerte dans nombre d’établissements scolaires. A Douarnenez, 95 parents ont choisi de porter plainte contre la municipalité, dénonçant un défaut d’information.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/11/en-bretagne-la-contamination-d-ecoles-au-radon-pousse-parents-et-personnel-educatif-a-demander-des-comptes_6820701_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
+   "s": "Rejeté par sa mère et finalement accepté par ses congénères, le jeune macaque japonais est décédé au zoo d’Ichikawa, après avoir contracté une infection intestinale parasitaire. Son sort et l’attractivité qu’il suscitait avaient été dénoncés par les défenseurs des animaux.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
+   "s": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "Le programme « Eco 40-60 » du lave-linge est-il vraiment plus écologique ?",
+   "s": "Chaque semaine, l’équipe du podcast Chaleur humaine répond à vos questions sur la transition climatique",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/11/le-programme-eco-40-60-du-lave-linge-est-il-vraiment-plus-ecologique_6820657_3244.html",
+   "cat": "Planète",
    "zone": "int"
   },
   {
@@ -110,230 +286,54 @@
    "s": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeudi.",
    "m": "Thu, 10 Dec 2026",
    "url": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
-   "s": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme pour exploiter les futurs réacteurs EPR2.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Alstom, en remportant le contrat des liaisons automatiques de l’aéroport Roissy - Charles-de-Gaulle, devient opérateur de transport en France",
-   "s": "Le contrat de 1,2 milliard d’euros décroché par le constructeur ferroviaire regroupe la fourniture de matériel roulant et son exploitation de 2028 à 2032. Une première sur le marché français.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/alstom-en-remportant-le-contrat-des-liaisons-automatiques-de-l-aeroport-roissy-charles-de-gaulle-devient-operateur-de-transport-en-france_6820367_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Le groupe belge Rossel finalise le rachat du groupe français Sud Ouest",
-   "s": "L’entité ainsi formée devient le numéro trois du secteur de la presse régionale en France, avec 400 millions d’euros de chiffre d’affaires, selon un communiqué commun des deux groupes.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-belge-rossel-finalise-le-rachat-du-groupe-francais-sud-ouest_6820357_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "La coalition « Désarmer Bolloré » multiplie les actions symboliques et non violentes contre le milliardaire",
-   "s": "Les organisations demandent la fin du monopole des magasins Relay dans les gares, l’arrêt de la chaîne de télévision CNews, et s’opposent à la prise de contrôle d’UGC par Canal+.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-coalition-desarmer-bollore-multiplie-les-actions-symboliques-et-non-violentes-contre-le-milliardaire_6820354_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
-   "s": "Les trains Oxygène sont les successeurs des vieux Corail hors d’âge, qui peinent à réaliser leurs services actuels sur les liaisons Intercités Paris-Clermont et Paris-Orléans-Limoges-Toulouse. Initialement prévus pour 2023, ils devraient être homologués pour l’été 2027.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
-   "cat": "Société",
-   "zone": "fr"
-  },
-  {
-   "t": "Rima Hassan fait appel de sa condamnation pour apologie du terrorisme, et saisit la CEDH après le classement de sa plainte contre Laurent Nuñez",
-   "s": "L’eurodéputée LFI a été condamnée, le 30 novembre, par le tribunal correctionnel de Paris, en raison d’un tweet, supprimé par la suite, citant l’auteur japonais d’un attentat meurtrier en Israël.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/10/rima-hassan-fait-appel-de-sa-condamnation-pour-apologie-du-terrorisme-et-saisit-la-cedh-apres-le-classement-de-sa-plainte-contre-laurent-nunez_6820368_3225.html",
-   "cat": "Société",
-   "zone": "fr"
-  },
-  {
-   "t": "Dans « Géoféminisme », l’eurodéputée Chloé Ridel cherche à repenser les relations internationales hors du patriarcat",
-   "s": "Le nouvel essai de l’élue européenne socialiste démontre que la brutalité des conflits armés est liée à la persistance d’une idéologie viriliste. D’autres modèles existent pourtant, comme le projet européen, qui déploient une solidarité contraire au régime de la force.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/10/dans-geofeminisme-l-eurodeputee-chloe-ridel-cherche-a-repenser-les-relations-internationales-hors-du-patriarcat_6820374_3232.html",
-   "cat": "Société",
-   "zone": "fr"
-  },
-  {
-   "t": "Affaire Saint-Genès : l’enseignant, jugé pour une série de viols et d’agressions sexuelles sur mineurs, condamné à vingt ans de réclusion",
-   "s": "Gilles Delignac enseignait en classe de CM1 au sein de la très prisée institution Saint-Genès La Salle, à Bordeaux. Il comparaissait depuis le 30 novembre pour, notamment, 18 viols sur mineurs et 6 agressions sexuelles sur des élèves, commis entre 2008 et 2023.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-l-enseignant-juge-pour-une-serie-de-viols-et-d-agressions-sexuelles-sur-mineurs-condamne-a-20-ans-de-reclusion_6820373_3224.html",
-   "cat": "Société",
-   "zone": "fr"
-  },
-  {
-   "t": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
-   "s": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme pour exploiter les futurs réacteurs EPR2.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
-   "cat": "Société",
-   "zone": "fr"
-  },
-  {
-   "t": "La Cour européenne des droits de l’homme se penche sur l’affaire Luis Bico, tué par la police en 2017",
-   "s": "En août 2017, alors qu’il tentait d’échapper à une arrestation au volant de sa voiture, ce quadragénaire atteint de schizophrénie, en plein épisode de décompensation, avait essuyé une vingtaine de tirs, dont deux mortels. Après un non-lieu prononcé par la justice française, sa famille a saisi la CEDH.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/10/la-cour-europeenne-des-droits-de-l-homme-se-penche-sur-l-affaire-luis-bico-tue-par-la-police-en-2017_6820362_3224.html",
-   "cat": "Société",
-   "zone": "fr"
-  },
-  {
-   "t": "Le PSG mis en examen dans l’affaire des « barbouzeries »",
-   "s": "Le club de football parisien a été mis en examen, jeudi 3 décembre, notamment pour « trafic d’influence », dans le dossier judiciaire d’espionnage à tiroirs mené par deux juges d’instruction.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/10/le-paris-saint-germain-mis-en-examen-dans-l-affaire-des-barbouzeries_6820292_3224.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Félix Lebrun, plus puissant physiquement, n’en finit pas de lorgner les sommets avant les Finals de tennis de table",
-   "s": "Le pongiste français de 20 ans, actuellement numéro 3 mondial, compte parmi les favoris de cette compétition, qui réunit les 16 meilleurs joueurs de l’année à partir de mercredi, à Hongkong.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/10/felix-lebrun-plus-puissant-physiquement-n-en-finit-pas-de-lorgner-les-sommets-avant-les-finals-de-tennis-de-table_6820284_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Ligue des champions : Kylian Mbappé illumine le choc entre le Real Madrid et Arsenal",
-   "s": "Auteur d’un doublé exceptionnel, mercredi sur la pelouse des Gunners, l’attaquant français a participé à la victoire spectaculaire des Madrilènes (2-4), qui occupent la tête du classement de la phase de ligue de la compétition.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/10/kylian-mbappe-illumine-le-choc-de-ligue-des-champions-face-a-arsenal-et-permet-au-real-madrid-de-s-imposer_6819855_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Ligue des champions : victorieux, le RC Lens et Lille se relancent pour la suite de la compétition",
-   "s": "Grâce à leurs victoires contre Bodo Glimt (4-0) et Stuttgart (1-0), mercredi, les Lensois et les Lillois ont repris espoir sur la scène européenne. Ils devront réaliser un sans-faute en janvier pour se qualifier pour les barrages.",
-   "m": "Wed, 09 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-les-resumes-des-victoires-du-rc-lens-et-de-lille-qui-se-relancent-pour-la-suite-de-la-competition_6819854_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Lens-Bodo Glimt ; Stuttgart-Lille : revivez les victoires des Sang et Or et des Dogues qui se relancent en Ligue des champions",
-   "s": "Après des débuts difficiles en Ligue des champions, les Lensois et les Lillois ont assuré l’essentiel en l’emportant face à Bodo Glimt (4-0) et Stuttgart (1-0), mercredi. Ces deux victoires permettent aux clubs nordistes de croire en leurs chances de qualification.",
-   "m": "Wed, 09 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/live/2026/12/09/en-direct-lens-bodo-glimt-stuttgart-lille-suivez-les-matchs-de-ligue-des-champions_6819830_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Football : un syndicat réclame de meilleures conditions de travail pour les joueuses féminines",
-   "s": "D’après l’enquête de la Fifpro auprès de joueuses ayant participé à des tournois continentaux, 90 % d’entre elles jugent leur rémunération insuffisante, une sur cinq n’en touchant même aucune.",
-   "m": "Wed, 09 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/09/football-un-syndicat-reclame-de-meilleures-conditions-de-travail-pour-les-joueuses-feminines_6819807_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
-   "s": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeudi.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
    "cat": "Planète",
    "zone": "int"
   },
   {
-   "t": "La Chine découvre les nouveaux dilemmes de la décarbonation",
-   "s": "Grâce à une ambitieuse politique d’installation d’énergies renouvelables et au ralentissement de son économie, Pékin parvient à contenir ses émissions de gaz à effet de serre. Mais le premier émetteur de CO₂ de la planète ne crie pas victoire, tant le charbon reste majeur dans son mix énergétique.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
-   "s": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme pour exploiter les futurs réacteurs EPR2.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Le pas de deux de la Coordination rurale : rester contestataire et peser dans les décisions",
-   "s": "En ouverture de son congrès, jeudi 10 décembre, le syndicat agricole a expliqué vouloir adopter une posture plus réformiste pour peser davantage dans les résolutions commerciales, politiques et environnementales qui encadrent le métier d’agriculteur.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-pas-de-deux-de-la-coordination-rurale-rester-contestataire-et-peser-dans-les-decisions_6820342_3234.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "MaPrimeRenov’ à nouveau rabotée, la rénovation des maisons individuelles largement impactée",
-   "s": "L’Agence nationale de l’habitat a adopté mercredi 9 décembre au soir un budget pour 2027 d’un peu plus de 3 milliards d’euros, contre 4,4 en 2026. MaPrimeRenov’ est recentrée sur les rénovations d’ampleur, qui voient néanmoins leurs objectifs revus à la baisse.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/10/maprimerenov-a-nouveau-rabotee-la-renovation-des-maisons-individuelles-largement-impactee_6820325_3224.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Il y a environ 1 360 loups en France : une augmentation soudaine de 25 % qui suscite le scepticisme des associations environnementales",
-   "s": "L’évaluation annuelle effectuée par l’Office français de la biodiversité indique une progression forte de la population, une hausse significative qui « trouble » les associations environnementales. D’autant que le chiffre déterminera le quota de loups pouvant être tués en 2027.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/10/il-y-a-environ-1-360-loups-en-france-une-augmentation-soudaine-de-25-qui-suscite-le-scepticisme-des-associations-environnementales_6820315_3244.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "« GTA VI », une manne financière pour la Bibliothèque nationale de France",
-   "s": "Pendant un mois, les façades du site de Tolbiac, à Paris, sont recouvertes d’immenses appels publicitaires célébrant le lancement de la nouvelle version du jeu vidéo, dans le cadre d’un partenariat entre le mastodonte Rockstar Games et la BNF.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/10/gta-vi-une-manne-financiere-pour-la-bibliotheque-nationale-de-france_6820360_3246.html",
+   "t": "La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris",
+   "s": "L’estampe, qui est devenue l’une des images les plus emblématiques et célèbres de l’histoire de l’art, était estimée entre 500 000 et 600 000 euros.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« En boucle. Une histoire de la désinformation », sur TV5Monde+ : de Gutenberg aux algorithmes, comment les fake news travestissent le réel",
-   "s": "Le documentaire de Richard Berthollet montre que les fausses informations ne datent pas des réseaux sociaux.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/10/en-boucle-une-histoire-de-la-desinformation-sur-tv5monde-de-gutenberg-aux-algorithmes-comment-les-fake-news-travestissent-le-reel_6820353_3246.html",
+   "t": "Frs Taga, rappeur, écrivain et ouvrier, conjure l’échec",
+   "s": "Révélé par une vidéo virulente sur ses collègues rappeurs et relayée par Booba, le MC de la Haute-Loire publie « Dernier échec », un album très attendu où il raconte ses dix années en usine.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/11/frs-taga-rappeur-ecrivain-et-ouvrier-conjure-l-echec_6820759_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "Avec « Les Odyssées de Jules Verne », Laure Grandbesançon revient sur scène avec sa fabrique à histoires",
-   "s": "Au Théâtre Saint-Georges, à Paris, l’autrice et interprète de l’un des podcasts pour enfants les plus écoutés de France Inter propose, avec Baptiste Belaïd et Charlotte Saliou, une ludique et divertissante plongée dans l’univers de l’écrivain.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/10/avec-les-odyssees-de-jules-verne-laure-grandbesancon-revient-sur-scene-avec-sa-fabrique-a-histoires_6820345_3246.html",
+   "t": "Un groupe intégriste catholique vandalise une exposition d’art contemporain à la Pitié-Salpêtrière, à Paris",
+   "s": "Des activistes se réclamant du collectif Défendons nos églises ont décroché et déplacé des œuvres exposées dans la chapelle Saint-Louis de l’hôpital.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/11/un-groupe-integriste-catholique-vandalise-une-exposition-d-art-contemporain-a-la-pitie-salpetriere-a-paris_6820745_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "Une nouvelle action anti-Bolloré s’est tenue devant un magasin Relay à Paris",
-   "s": "Plusieurs actions ont été menées ces dernières semaines par des militants, venus notamment du collectif Désarmer Bolloré, qui dénoncent l’influence du milliardaire d’extrême droite.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/10/une-nouvelle-action-anti-bollore-s-est-tenue-devant-un-magasin-relay-a-paris_6820340_823448.html",
+   "t": "Un apéro avec Sheila O’Connor, de « La Boum » : « Quand tu es une fille de la rue, tu ne fais confiance à personne sauf à toi-même »",
+   "s": "Chaque semaine, « L’Epoque » paie son coup. La « Poulidor du cinoche », qui incarnait la meilleure amie de Vic, incarnée par Sophie Marceau, dans le film de Claude Pinoteau, en 1980, revient sur sa drôle de vie dans la pièce de théâtre qu’elle a écrite, et dans laquelle elle joue son propre rôle.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/11/un-apero-avec-sheila-o-connor-de-la-boum-quand-tu-es-une-fille-de-la-rue-tu-ne-fais-confiance-a-personne-sauf-a-toi-meme_6820746_4497916.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "Cartes illimitées, accès en zone rurale… une loi de soutien à la filière cinématographique française adoptée par le Parlement",
-   "s": "Le texte prévoit notamment d’augmenter le prix de référence associé aux entrées avec des cartes illimitées, qui rémunère les créateurs et distributeurs. Il prévoit aussi que le CNC puisse « imposer » la distribution des films dans certaines zones en cas de déséquilibre.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/10/cartes-illimitees-acces-en-zone-rurale-une-loi-de-soutien-a-la-filiere-cinematographique-francaise-adoptee-par-le-parlement_6820324_3246.html",
+   "t": "La mort de Don McLean, auteur du tube « American Pie », devenu un classique de la chanson aux Etats-Unis",
+   "s": "Connu essentiellement pour deux titres, « American Pie » et « Vincent », extraits de son deuxième album paru en 1971, le chanteur américain est mort le 10 décembre, à l’âge de 81 ans.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/disparitions/article/2026/12/11/la-mort-de-don-mclean-auteur-du-tube-american-pie-devenu-un-classique-de-la-chanson-aux-etats-unis_6820742_3382.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "La cinéaste Naoko Yamada, peintre des sentiments adolescents, à l’affiche de deux festivals en France",
-   "s": "La réalisatrice japonaise de films et de séries d’animation, dont le nouveau long-métrage, « The Colors Within », sort en salle mercredi 16 décembre, est l’invitée d’honneur du Forum des images, à Paris, et d’ExtrAnimation, à Nantes.",
-   "m": "Thu, 10 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/10/la-cineaste-naoko-yamada-peintre-des-sentiments-adolescents-a-l-affiche-de-deux-festivals-en-france_6820321_3246.html",
+   "t": "Fin de « Groland » : retour sur trente-quatre ans d’émission, de « Nulle part ailleurs » au Canal+ de Vincent Bolloré",
+   "s": "Exception dans le paysage audiovisuel, le programme satirique, lancé en 1992 sur Canal+, s’arrête samedi 12 décembre. La fin d’une aventure menée par Benoît Delépine, Gustave Kervern et Jules-Edouard Moustic.",
+   "m": "Fri, 11 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/11/fin-de-groland-retour-sur-trente-quatre-ans-d-emission-de-nulle-part-ailleurs-au-canal-de-vincent-bollore_6820738_3246.html",
    "cat": "Culture",
    "zone": "int"
   }
