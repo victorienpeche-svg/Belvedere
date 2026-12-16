@@ -1,197 +1,229 @@
 {
- "genere_le": "16/12/2026 00:49 UTC",
+ "genere_le": "16/12/2026 15:41 UTC",
  "articles": [
   {
-   "t": "Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée",
-   "s": "L’exécutif présente ce texte, qu’il a lui-même initié, comme une réponse à la recrudescence des actes de haine. Son examen à l’Assemblée nationale, à la mi-janvier, s’annonce plus mouvementé, tandis qu’une précédente initiative sur ce thème avait fait polémique.",
+   "t": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
+   "s": "Une trentaine d’opposants ont manifesté contre le dépôt d’une gerbe devant le monument commémorant l’abolition de l’esclavage, à Saint-Pierre, perturbant le déplacement de trois jours de la candidate du RN à la présidentelle 2027 sur l’île, verrouillé et à bonne distance de la population.",
    "m": "Wed, 16 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "EN DIRECT, présidentielle 2027 : les dernières informations politiques",
-   "s": "David Lisnard (Nouvelle Energie) a annoncé qu’il se mettra en retrait de la gouvernance de l’Association des maires de France à partir du 15 janvier. Marine Le Pen (RN) a ciblé pour la première fois David Lisnard, dénonçant sa « radicalité ». Elle a notamment étrillé la « dérégulation généralisée qu’il propose ».",
+   "t": "« S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump",
+   "s": "Lors de la conférence de presse conjointe avec Volodymyr Zelensky, le président français a répondu à Donald Trump qui a affirmé lors du G20 qu’il pensait que le président ukrainien « ne voulait pas conclure un accord » sur la fin de la guerre en Ukraine.",
    "m": "Wed, 16 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-dernieres-informations-politiques_6821351_823448.html",
+   "url": "https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
-   "s": "Réunies mardi 15 décembre au ministère de l’intérieur pour de nouvelles consultations, les forces politiques n’ont pas réussi à s’accorder sur le très sensible calendrier électoral. La majorité réclame néanmoins l’avancement d’une semaine du scrutin. A l’exécutif désormais de trancher.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
-   "s": "Le parquet de Paris a ouvert une enquête, mardi 15 décembre, contre l’ancienne chroniqueuse russe des médias du groupe de Vincent Bolloré, qui ne s’était pas inscrite au répertoire de l’influence étrangère, créé en 2024.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "A Paris, le premier budget de la mandature d’Emmanuel Grégoire voté, le sort de la taxe foncière en suspens",
-   "s": "Le nouvel édile socialiste, Emmanuel Grégoire, entend faire du logement une priorité en augmentant de 160 millions d’euros l’enveloppe qui lui est consacrée. Les débats se cristallisent autour de la possible augmentation de la taxe foncière, que l’opposition refuse.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/a-paris-le-premier-budget-de-la-mandature-d-emmanuel-gregoire-vote-le-sort-de-la-taxe-fonciere-en-suspens_6821911_823448.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "Budget 2027 : des lignes de TER menacées dans trois régions en raison d’une baisse des compensations annuelles versées par l’Etat",
-   "s": "Le budget 2027 prévoit la suppression de 52,5 millions d’euros de compensations annuelles versées par l’Etat aux régions Centre-Val de Loire, des Hauts-de-France et du Grand Est.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/budget-2027-des-lignes-de-ter-menacees-dans-trois-regions-en-raison-d-une-baisse-des-compensations-annuelles-versees-par-l-etat_6821910_823448.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
-   "s": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains pays » ne se rallient pas au choix du président américain de parler de « superintelligence » pour désigner l’intelligence artificielle.",
+   "t": "EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
+   "s": "S’adressant au premier ministre, le sénateur Mathieu Darnaud (Les Républicains) déclare qu’il ne s’« épancher[a] pas plus longtemps sur le contenu de ce 49.3 tant il dit tout sur l’écart qu’il y a entre ce que nous avions proposé et ce que vous avez acté ».",
    "m": "Wed, 16 Dec 2026",
-   "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
-   "cat": "International",
-   "zone": "int"
+   "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
+   "cat": "Politique",
+   "zone": "fr"
   },
   {
-   "t": "EN DIRECT, guerre en Ukraine : sept morts dans une attaque de missiles balistiques sur Kiev",
-   "s": "Selon le médiateur pour les droits humains ukrainien, Dmytro Lubinets, les victimes « se trouvaient simplement à un arrêt de transports en commun » pour « attendre leur bus ». L’attaque russe, menée mardi soir, a aussi fait dix blessés, dont quatre enfants, selon le maire de la ville, Vitali Klitschko.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
-   "s": "Le parquet de Paris a ouvert une enquête, mardi 15 décembre, contre l’ancienne chroniqueuse russe des médias du groupe de Vincent Bolloré, qui ne s’était pas inscrite au répertoire de l’influence étrangère, créé en 2024.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »",
-   "s": "Les eurodéputés, jugeant suffisantes les réformes déjà adoptées par le nouveau premier ministre hongrois Peter Magyar, ont voté, mardi 15 décembre, pour mettre fin à la procédure de l’article 7 du traité sur l’Union européenne, lancée en 2018 contre le pays, alors dirigé par Viktor Orban.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "En Ukraine, après quatre ans sans nouvelles, des femmes retrouvent leurs maris lors du plus large échange de prisonniers depuis le début de la guerre : « Tout tremble autour de moi, j’ai même oublié mon prénom »",
-   "s": "Plus de trois mille détenus, Russes et Ukrainiens, doivent être échangés entre mardi 15 et mercredi 16 décembre, dans la région de Tchernihiv, au nord de l’Ukraine. Une partie d’entre eux est arrivée en car, mardi soir, accueillie par plusieurs centaines de personnes.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "Un colonel français à la retraite accusé de « banaliser » le génocide de Srebrenica",
-   "s": "Le Conseil représentatif des institutions et de la communauté croates de France a déposé une plainte contre Jacques Hogard, lui reprochant d’avoir minoré, sur une chaîne YouTube, les exactions commises dans la ville bosnienne en juillet 1995.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/15/un-colonel-francais-a-la-retraite-accuse-de-banaliser-le-genocide-de-srebrenica_6821907_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "Budget 2027 : des lignes de TER menacées dans trois régions en raison d’une baisse des compensations annuelles versées par l’Etat",
-   "s": "Le budget 2027 prévoit la suppression de 52,5 millions d’euros de compensations annuelles versées par l’Etat aux régions Centre-Val de Loire, des Hauts-de-France et du Grand Est.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/budget-2027-des-lignes-de-ter-menacees-dans-trois-regions-en-raison-d-une-baisse-des-compensations-annuelles-versees-par-l-etat_6821910_823448.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Marché du timbre : un 1 franc vermillon à 150 000 euros et un 5 francs « Empire » rarissime à 125 000 euros",
-   "s": "A l’approche des fêtes de Noël, il est peut-être temps pour les collectionneurs de se faire plaisir… avec des timbres de France et du Royaume-Uni bénéficiant de mises à prix à six chiffres.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/15/marche-du-timbre-un-1-franc-vermillon-a-150-000-euros-et-un-5-francs-empire-rarissime-a-125-000-euros_6821904_1657007.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
-   "s": "La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour, dans un rapport publié mardi 15 décembre. La dernière réforme majeure de leurs implantations remonte à 1926.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Pour atténuer les nuisances dues aux avions, l’aide à l’insonorisation des habitations proches des aéroports est améliorée",
-   "s": "Selon un plan dévoilé, mardi 15 décembre, par le ministère des transports, les travaux d’amélioration de l’habitat situé à proximité des grands aéroports seront pris en charge à 100 % et leur plafond maximal sera relevé. Il ne semble néanmoins pas sûr que ce nouveau dispositif suffise à protéger l’ensemble des personnes affectées par la surexposition au bruit des avions.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/pour-attenuer-les-nuisances-dues-aux-avions-l-aide-a-l-insonorisation-des-habitations-proches-des-aeroports-est-amelioree_6821899_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Chemins de fer italiens : 200 milliards d’euros d’investissement sur dix ans pour moderniser le réseau et ouvrir de nouvelles lignes",
-   "s": "Le détail des dépenses reste encore flou, mais une grande partie sera affectée à la rénovation du réseau et à la modernisation des stations. L’entreprise prévoit aussi l’ouverture de plusieurs lignes dont Milan-Munich et Paris-Londres.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/chemins-de-fer-italiens-200-milliards-d-euros-d-investissement-sur-dix-ans-pour-moderniser-le-reseau-et-ouvrir-de-nouvelles-lignes_6821894_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027",
-   "s": "Le comité technique des véhicules à moteur a validé, mardi 15 décembre, le système de Tesla qui permet la conduite assistée, mais oblige le conducteur à rester vigilant. La décision sera publiée en janvier et Tesla pourra alors activer la fonctionnalité dans les pays comme la France où elle ne l’est pas encore.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "L’université de Nantes condamne l’agression de sa présidente, Carine Bernault, par un « individu masqué »",
-   "s": "« Aucun désaccord, aucune revendication ne saurait justifier la violence, les intimidations ou les menaces », a souligné l’établissement dans un communiqué, ajoutant que Carine Bernault avait porté plainte contre X.",
+   "t": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
+   "s": "Passé de la gauche au centre-droit, l’ancien ministre délégué d’Emmanuel Macron, aujourd’hui « sans étiquette », tente de se faire connaître grâce à un tour de France.",
    "m": "Wed, 16 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/16/l-universite-de-nantes-condamne-l-agression-de-sa-presidente-carine-bernault-par-un-individu-masque_6821962_3224.html",
-   "cat": "Société",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html",
+   "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée",
-   "s": "L’exécutif présente ce texte, qu’il a lui-même initié, comme une réponse à la recrudescence des actes de haine. Son examen à l’Assemblée nationale, à la mi-janvier, s’annonce plus mouvementé, tandis qu’une précédente initiative sur ce thème avait fait polémique.",
+   "t": "Hommage national à Ginette Kolinka : le RN, parti de l’outrage à la mémoire",
+   "s": "Le parti de Marine Le Pen, fondé par d’anciens membres de la Waffen-SS, s’obstine à rejeter la demande de la famille Kolinka que ses représentants ne soient pas présents à la cérémonie aux Invalides, jeudi.",
    "m": "Wed, 16 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/16/hommage-national-a-ginette-kolinka-le-rn-parti-de-la-memoire-outragee_6822175_3232.html",
+   "cat": "Politique",
+   "zone": "fr"
+  },
+  {
+   "t": "Hommage national à Ginette Kolinka : le grand rabbin de France appelle le RN, qui maintient sa présence, à faire « un pas de retrait »",
+   "s": "Malgré la volonté de la famille Kolinka et l’appel à la « décence » d’Emmanuel Macron, le parti d’extrême droite affirme vouloir représenter ses électeurs lors de l’hommage national à cette figure de la mémoire de la Shoah.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/16/hommage-national-a-ginette-kolinka-le-grand-rabbin-de-france-appelle-le-rn-qui-maintient-sa-presence-a-faire-un-pas-de-retrait_6822170_823448.html",
+   "cat": "Politique",
+   "zone": "fr"
+  },
+  {
+   "t": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
+   "s": "La ville d’Amagasaki a décidé, mardi 15 décembre, de faire appel de la décision inédite, prononcée début décembre, qui l’obligeait à reconnaître le certificat de mariage de la Japonaise Rei Watanabe-Prosper et la Française Coralie Watanabe-Prosper.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "« S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump",
+   "s": "Lors de la conférence de presse conjointe avec Volodymyr Zelensky, le président français a répondu à Donald Trump qui a affirmé lors du G20 qu’il pensait que le président ukrainien « ne voulait pas conclure un accord » sur la fin de la guerre en Ukraine.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+   "s": "Stephen Yaxley-Lennon, alias Tommy Robinson, l’un des militants d’extrême droite les plus influents en Europe, avait été à la source des émeutes islamophobes d’août 2024 qui avait secoué le Royaume-Uni.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "« Savoir quand et où il meurt sur le champ de bataille » : comment une entreprise russe recrute et espionne des Africains pour combattre en Ukraine",
+   "s": "OpenAI, Anthropic et Meta ont dévoilé, mardi, une opération de recrutement militaire pilotée, de Moscou, par une entreprise qui s’est servie de leurs outils pour attirer des candidats, organiser leur départ et s’assurer qu’ils rejoignent le front ukrainien.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/16/savoir-quand-et-ou-il-meurt-sur-le-champ-de-bataille-comment-une-entreprise-russe-recrute-et-espionne-des-africains-pour-combattre-en-ukraine_6822204_3212.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "Les nouveaux réseaux russes de recrutement de soldats en Afrique",
+   "s": "Les recruteurs cherchent désormais des combattants ailleurs qu’au Kenya, au Ghana et en Afrique du Sud, pays dans lesquels les voies de recrutement ont été largement coupées par les autorités. Depuis 2022, 5 500 Africains ont été enrôlés par l’armée russe, attirés par des promesses d’emplois trompeuses.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
+   "s": "La publication de la liste des pays où l’UE continuera d’envoyer des déchets métalliques a été retardée de plusieurs semaines, ayant suscité de nombreuses discussions à Bruxelles ; elle se heurtait en particulier à une loi de 2024 favorisant le recyclage de ces déchets.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+   "s": "La plateforme de réservation de nuitée touristique est condamnée pour plusieurs manquements dont l’absence de déclaration et de reversement de la taxe de séjour entre 2020 et 2021.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Chez Marionnaud, les salariés redoutent une casse sociale",
+   "s": "Mobilisé par les ventes de fin d’année, le personnel de l’enseigne de parfumerie s’inquiète de la reprise de l’entreprise par David Konckier, principal actionnaire du groupe Bogart, finalisée début novembre.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/chez-marionnaud-les-salaries-redoutent-une-casse-sociale_6822214_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+   "s": "Le territoire de Plaine Commune regroupant huit villes de Seine-Saint-Denis a voté un moratoire sur l’installation de nouveaux centres de données. La Seine-Saint-Denis a longtemps été un eldorado pour les opérateurs de data centers.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "En Inde, les déboires de la compagnie low cost SpiceJet révèlent la vulnérabilité du secteur aérien",
+   "s": "Plombée par un manque de trésorerie et endettée, la compagnie voit son avenir s’assombrir. Sa déroute met en lumière les fragilités de l’aviation civile indienne, un paradoxe dans un pays qui a vu son nombre de passagers plus que doubler en dix ans.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/en-inde-les-deboires-de-la-compagnie-low-cost-spicejet-revelent-la-vulnerabilite-du-secteur-aerien_6822195_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Location touristique : pourquoi multiplier les plateformes peut augmenter votre imposition",
+   "s": "Mettre son bien immobilier en location sur plusieurs sites expose les loueurs à différentes politiques de prix, au risque d’augmenter leur base imposable, prévient Baptiste Bochart, juriste au cabinet JD2M.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/16/location-touristique-pourquoi-multiplier-les-plateformes-peut-augmenter-votre-imposition_6822192_1657007.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
+   "s": "Une instance consultative rattachée à Bercy a rendu un avis défavorable à la banque, qui l’avait saisie après une rectification fiscale à plus de 200 millions d’euros. Cette affaire de fraude à l’impôt sur les dividendes coûte à l’Etat plusieurs milliards d’euros chaque année.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Sur le canal Saint-Martin, une soirée pour célébrer les 20 ans des Enfants de Don Quichotte et tenter de mettre la défense des sans-abris au cœur de la présidentielle",
+   "s": "Les associations de lutte contre le mal-logement ont réuni quelque 300 personnes dans la soirée de mardi 15 décembre pour sensibiliser les candidats à l’explosion du nombre de personnes à la rue.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/16/sur-le-canal-saint-martin-une-soiree-pour-celebrer-les-20-ans-des-enfants-de-don-quichotte-et-tenter-de-mettre-la-defense-des-sans-abris-au-c-ur-de-la-presidentielle_6822224_3224.html",
    "cat": "Société",
    "zone": "fr"
   },
   {
-   "t": "Au procès de la Duchère à Lyon, un réquisitoire pour « sortir du piège du narcotrafic »",
-   "s": "Des peines de huit à trente ans de réclusion ont été requises contre les principaux accusés d’une série de crimes sur fonds de trafic de stupéfiants. Pour les deux avocats généraux, « une nouvelle stratégie judiciaire » doit répondre à la puissance et l’organisation des réseaux.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/15/au-proces-de-la-duchere-a-lyon-un-requisitoire-pour-sortir-du-piege-du-narcotrafic_6821917_3224.html",
+   "t": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
+   "s": "Auprès du « Monde », le parquet de Marseille explique que la créatrice de contenu, suivie sur Instagram par 45 000 personnes, avait partagé, le 6 décembre, un portrait du milliardaire franco-libanais accompagné d’un émoji « pistolet » et de la mention « kill the rich ».",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
    "cat": "Société",
    "zone": "fr"
   },
   {
-   "t": "VIDEO Soumission chimique : les images de l’échange entre Gisèle Pelicot et Joanne Young",
-   "s": "Les deux femmes, victimes de soumission chimique et de viols orchestrés par leurs maris respectifs, ont été réunies pour la première fois par la BBC.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/video/2026/12/15/soumission-chimique-les-images-de-l-echange-entre-gisele-pelicot-et-joanne-young_6821909_3224.html",
+   "t": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+   "s": "Stephen Yaxley-Lennon, alias Tommy Robinson, l’un des militants d’extrême droite les plus influents en Europe, avait été à la source des émeutes islamophobes d’août 2024 qui avait secoué le Royaume-Uni.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
    "cat": "Société",
    "zone": "fr"
   },
   {
-   "t": "Démographie : la baisse de la natalité en recul en 2026, un possible « point de bascule »",
-   "s": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024. Une variation notable, mais qu’il est trop tôt pour qualifier de tendance.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
+   "t": "Une épidémie d’anthrax liée à la consommation de viande d’hippopotame au Kenya, au moins 5 personnes tuées",
+   "s": "Plusieurs localités situées le long du fleuve Sabaki, où la dépouille d’un animal contaminé avait été retrouvée, connaissent depuis une épidémie d’anthrax, 1 456 personnes exposées à la bactérie ayant été recensées, selon les autorités locales.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/16/au-kenya-une-epidemie-d-anthrax-liee-a-la-consommation-de-viande-d-hippopotame-a-fait-cinq-morts_6822189_3212.html",
    "cat": "Société",
    "zone": "fr"
   },
   {
-   "t": "L’Europe est submergée par les effets d’un « tsunami » de cocaïne, selon le rapport d’une agence internationale",
-   "s": "L’agence qui rend très rarement public ses rapports, tient à alerter l’opinion. Les réseaux de trafic évitent désormais au maximum les grands ports et utilisent des embarcations légères et rapides.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/15/l-europe-est-submergee-par-les-effets-d-un-tsunami-de-cocaine-selon-le-rapport-d-une-agence-internationale_6821902_3210.html",
+   "t": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
+   "s": "Une instance consultative rattachée à Bercy a rendu un avis défavorable à la banque, qui l’avait saisie après une rectification fiscale à plus de 200 millions d’euros. Cette affaire de fraude à l’impôt sur les dividendes coûte à l’Etat plusieurs milliards d’euros chaque année.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
    "cat": "Société",
    "zone": "fr"
+  },
+  {
+   "t": "Le nombre de journalistes emprisonnés dans le monde s’élève à 341, en grande partie pour des accusations d’atteinte à la sûreté de l’Etat",
+   "s": "Le Comité pour la protection des journalistes alerte sur une dérive dans des pays dits « démocratiques », comme la France, les Etats-Unis ou l’Argentine, où « des journalistes ont été présentés comme des menaces pour la sécurité nationale ».",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/16/le-nombre-de-journalistes-emprisonnes-dans-le-monde-s-eleve-a-341-en-grande-partie-pour-des-accusations-d-atteinte-a-la-surete-de-l-etat_6822181_3224.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "Imane Khelif : les images de son retour sur le ring, deux ans après sa médaille d’or aux Jeux olympiques",
+   "s": "Ce premier combat professionnel pour la boxeuse algérienne s’est déroulé le mardi 15 décembre. Il s’est soldé par une victoire pour Imane Khelif face à la française Elsa Hemat.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/videos/video/2026/12/16/imane-khelif-les-images-de-son-retour-sur-le-ring-deux-ans-apres-sa-medaille-d-or-aux-jeux-olympiques_6822197_1669088.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "Le rugby français défend son « salary cap », et conforte ses ajustements aux demandes des clubs",
+   "s": "Dans son rapport annuel, publié mercredi, la Ligue nationale de rugby ne constate aucun dépassement du plafond salarial par les clubs du Top 14 lors de la saison 2025-2026, alors que le Stade toulousain a été sanctionné à plusieurs reprises ces dernières années.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/16/malgre-les-affaires-visant-le-stade-toulousain-le-rugby-francais-estime-que-le-salary-cap-fait-toujours-ses-preuves_6822193_3242.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "La boxeuse Imane Khelif signe un retour victorieux à Paris pour ses débuts professionnels, deux ans après son titre olympique",
+   "s": "L’Algérienne n’avait plus combattu depuis le 10 août 2024, lorsqu’elle avait remporté la médaille d’or des − 66 kg aux Jeux olympiques 2024.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/16/deux-ans-apres-son-titre-olympique-la-boxeuse-imane-khelif-signe-un-retour-victorieux-a-paris-pour-ses-debuts-professionnels_6822166_3242.html",
+   "cat": "Sport",
+   "zone": "int"
+  },
+  {
+   "t": "Gianni Infantino espérait lancer son projet de société commerciale sans approbation du conseil et du congrès de la FIFA",
+   "s": "Selon les informations du « Monde », le président de la Fédération internationale de football ne s’est laissé convaincre qu’à l’été, par sa garde rapprochée, d’inclure clairement une clause imposant le vote des deux entités.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/sport/article/2026/12/16/gianni-infantino-esperait-lancer-son-projet-de-societe-commerciale-sans-approbation-du-conseil-et-du-congres-de-la-fifa_6822140_3242.html",
+   "cat": "Sport",
+   "zone": "int"
   },
   {
    "t": "Ultra-trail : l’UTMB annonce une série de réformes pour désengorger la vallée de Chamonix",
@@ -202,7 +234,7 @@
    "zone": "int"
   },
   {
-   "t": "Le difficile équilibre de Philippe Diallo, entre la gestion d’une Fédération française de football sous tension et la campagne pour la présidence de la FIFA",
+   "t": "Le difficile équilibre de Philippe Diallo entre la gestion d’une Fédération française de football sous tension et la campagne pour la présidence de la FIFA",
    "s": "Le président de la FFF doit faire face à des crispations internes relatives à la réforme des statuts de l’instance. Celles-ci ont eu raison d’un déplacement à l’étranger où il comptait engranger des soutiens en vue du scrutin international de mars 2027.",
    "m": "Tue, 15 Dec 2026",
    "url": "https://www.lemonde.fr/sport/article/2026/12/15/le-difficile-equilibre-de-philippe-diallo-entre-la-gestion-d-une-federation-francaise-de-football-sous-tension-et-la-campagne-pour-la-presidence-de-la-fifa_6821901_3242.html",
@@ -210,130 +242,98 @@
    "zone": "int"
   },
   {
-   "t": "Rayan Cherki en plein déclassement à Manchester City malgré les louanges du début de saison",
-   "s": "Critiqué publiquement par son entraîneur, l’international français se retrouve cantonné sur le banc de touche depuis plusieurs matchs. Il pourrait bénéficier de la rencontre de Coupe de la Ligue anglaise contre Bradford, mardi, pour glaner du temps de jeu.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/15/rayan-cherki-en-plein-declassement-a-manchester-city-malgre-les-louanges-du-debut-de-saison_6821873_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Opération table rase dans le judo français à dix-huit mois des Jeux olympiques de Los Angeles 2028",
-   "s": "Le président de la Fédération française de judo, Stéphane Nomis, a démis de leurs fonctions tous les entraîneurs nationaux, lundi. Alexandre Borderieux et Frédérique Jossinet ont été nommés responsables des équipes de France masculine et féminine.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/15/operation-table-rase-dans-le-judo-francais-a-dix-huit-mois-des-jeux-olympiques-de-los-angeles-2028_6821848_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "« En acquérant les droits de la Ligue 1, BeIN Sports remporte une victoire encore loin d’en être une pour le football français »",
-   "s": "La plateforme franco-qatarie, qui diffusera le championnat de France de 2027 à 2032 contre 300 millions d’euros par an, est un sauveur équivoque pour un football professionnel en grande difficulté, estime Jérôme Latta dans sa chronique.",
-   "m": "Mon, 14 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/14/en-acquerant-les-droits-de-la-ligue-1-bein-sports-remporte-une-victoire-encore-loin-d-en-etre-une-pour-le-football-francais_6821604_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "La démission de Frédéric Vasseur à la tête de Ferrari acte son échec à ramener l’écurie au sommet de la F1",
-   "s": "En poste depuis janvier 2023, le dirigeant de 58 ans a annoncé quitter ses fonctions pour « raisons personnelles ». Depuis quelques semaines, il était critiqué pour sa gestion de la rivalité exacerbée entre ses deux pilotes, Lewis Hamilton et Charles Leclerc.",
-   "m": "Mon, 14 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/14/la-demission-de-frederic-vasseur-a-la-tete-de-ferrari-acte-son-echec-a-ramener-l-ecurie-au-sommet-de-la-f1_6821573_3242.html",
-   "cat": "Sport",
-   "zone": "int"
-  },
-  {
-   "t": "Démographie : la baisse de la natalité en recul en 2026, un possible « point de bascule »",
-   "s": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024. Une variation notable, mais qu’il est trop tôt pour qualifier de tendance.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Pour atténuer les nuisances dues aux avions, l’aide à l’insonorisation des habitations proches des aéroports est améliorée",
-   "s": "Selon un plan dévoilé, mardi 15 décembre, par le ministère des transports, les travaux d’amélioration de l’habitat situé à proximité des grands aéroports seront pris en charge à 100 % et leur plafond maximal sera relevé. Il ne semble néanmoins pas sûr que ce nouveau dispositif suffise à protéger l’ensemble des personnes affectées par la surexposition au bruit des avions.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/pour-attenuer-les-nuisances-dues-aux-avions-l-aide-a-l-insonorisation-des-habitations-proches-des-aeroports-est-amelioree_6821899_3234.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Au Brésil, l’agro-industrie étend son influence, au détriment de l’environnement",
-   "s": "Ce secteur, qui représente un quart du PIB national, a connu un essor spectaculaire depuis les années 1960. Le groupe parlementaire qui défend ses intérêts a encore gagné du terrain au Congrès lors des élections législatives du 5 octobre.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-bresil-comment-l-agro-industrie-etend-son-influence-au-detriment-de-l-environnement_6821822_3234.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
-   "s": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme si on réintègre des polluants dispensés du seuil réglementaire au terme d’expertises controversées.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Les émissions carbonées des 50 sites industriels les plus polluants de France diminuent, surtout en raison du déclin de l’activité",
-   "s": "Le Réseau Action Climat a documenté l’évolution des rejets de gaz à effet de serre du secteur entre 2019 et 2025. Son rapport est publié mardi alors que des négociations cruciales sur la décarbonation de l’industrie patinent à Bruxelles.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/15/les-emissions-carbonees-des-50-sites-industriels-les-plus-polluants-de-france-diminuent-surtout-en-raison-du-declin-de-l-activite_6821778_3244.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Comment on a construit un habitat collectif en Loire-Atlantique sans artificialiser",
-   "s": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. Aujourd’hui, des citoyens et la mairie de Plessé construisent un habitat collectif et écologique. Un projet sobre qui réjouit ses habitants, mais qui peine à se faire accepter dans la région.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/15/comment-on-a-construit-un-habitat-collectif-sans-artificialiser_6821766_6125299.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "« Avengers : Doomsday », embouteillage de super-héros dans l’univers Marvel",
-   "s": "Le cinquième épisode de la saga voit les personnages des autres films venir prêter main-forte pour vaincre le projet d’un docteur-sorcier mégalomaniaque.",
+   "t": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
+   "s": "La publication de la liste des pays où l’UE continuera d’envoyer des déchets métalliques a été retardée de plusieurs semaines, ayant suscité de nombreuses discussions à Bruxelles ; elle se heurtait en particulier à une loi de 2024 favorisant le recyclage de ces déchets.",
    "m": "Wed, 16 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/16/avengers-doomsday-embouteillage-de-super-heros-dans-l-univers-marvel_6821919_3246.html",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "Inondations dans l’Himalaya en août : le Népal confirme la mort ou la disparition de 4 627 personnes",
+   "s": "Des analyses ADN inédites mobilisent des experts internationaux pour identifier les victimes, tandis que de nouvelles lois accélèrent la reconnaissance officielle des disparus au Népal.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "« Conflits d’intérêts », « manque d’efficacité » : l’Autorité de la concurrence alerte sur les défaillances du modèle français de gestion des déchets",
+   "s": "Dans un avis rendu mercredi 16 décembre, le régulateur appelle à une refonte en profondeur des filières à responsabilité élargie du producteur.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/16/conflits-d-interets-manque-d-efficacite-l-autorite-de-la-concurrence-alerte-sur-les-defaillances-du-modele-francais-de-gestion-des-dechets_6822179_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+   "s": "Au terme de négociations âpres, les Vingt-Sept se sont mis d’accord pour la baisse du taux de capture des soles dans le golfe de Gascogne, la question des sardines reste pour sa part en suspens.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "Nucléaire : EDF investit, par le biais de sa filiale Framatome, 1 milliard d’euros dans une nouvelle forge au Creusot",
+   "s": "Ce projet va créer près de 200 emplois, avec des retombées qui devraient générer de 570 à 720 emplois indirects, selon EDF.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/16/nucleaire-edf-investit-par-le-biais-de-sa-filiale-framatome-1-milliard-d-euros-dans-une-nouvelle-forge-au-creusot_6822159_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
+   "s": "Une étude menée sur une large cohorte d’enfants français montre un lien entre la part d’alimentation bio consommée par les bébés entre 3 et 10 mois et la réduction de l’indice de masse corporelle jusqu’à l’âge de 10 ans.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "Les artistes Thomas Hirschhorn et Fanny de Chaillé transforment le musée d’art contemporain de Bordeaux en une agora joyeuse, ouverte à tous",
+   "s": "Le plasticien et la chorégraphe ont convié des étudiants en théâtre à suivre leurs cours sur place, invitant les visiteurs à se joindre à eux pour danser, clamer, chanter, revendiquer.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/16/les-artistes-thomas-hirschhorn-et-fanny-de-chaille-transforment-le-musee-d-art-contemporain-de-bordeaux-en-une-agora-joyeuse-ouverte-a-tous_6822225_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« Route algéricaine », le voyage aux quatre vents du cinéaste Rabah Ameur-Zaïmeche",
-   "s": "A bord d’un poids lourd, deux hommes avancent, stationnent, bifurquent, rencontrent le danger et l’entraide, à travers dunes et villages.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/15/route-algericaine-le-voyage-aux-quatre-vents-du-cineaste-rabah-ameur-zaimeche_6821897_3246.html",
+   "t": "La Bibliothèque nationale de France acquiert 900 manuscrits et documents de l’écrivain Marcel Proust",
+   "s": "La BNF a pris possession de ce fonds, qui était en mains privées, pour un montant de 7,7 millions d’euros, récoltés à la fois auprès des souscripteurs, de mécènes et de l’Etat.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/16/la-bibliotheque-nationale-de-france-acquiert-900-manuscrits-et-documents-de-l-ecrivain-marcel-proust_6822221_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« Carmen, l’oiseau rebelle » : Sébastien Laudenbach  revisite l’héroïne de Bizet  à travers le prisme de l’enfance",
-   "s": "La femme séductrice et vénéneuse sort ici à peine de l’adolescence et nous apparaît à travers le regard plein d’innocence d’un groupe de gamins. Des choix qui changent toute la couleur du drame.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/15/carmen-l-oiseau-rebelle-sebastien-laudenbach-revisite-l-heroine-de-bizet-a-travers-le-prisme-de-l-enfance_6821892_3246.html",
+   "t": "Au Théâtre de la Bastille, à Paris, « El Corazon de Ester » ou la drague folle d’Alberto Cortés",
+   "s": "Invité par le Festival d’automne, l’auteur, metteur en scène et acteur espagnol s’adonne à un show langoureux avec le public.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/16/au-theatre-de-la-bastille-a-paris-el-corazon-de-ester-ou-la-drague-folle-d-alberto-cortes_6822215_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« La bola negra », un récit choral tragique de l’histoire queer",
-   "s": "Le nouveau film du duo de cinéastes espagnols Javier Calvo et Javier Ambrossi est une épopée tragique où s’entrecroisent trois récits.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/15/la-bola-negra-un-recit-choral-tragique-de-l-histoire-queer_6821882_3246.html",
+   "t": "Au Musée Matisse, à Nice, les œuvres de l’Américain Alex Katz dialoguent avec celles du maître français",
+   "s": "A la fin des années 1940, le peintre Alex Katz, aujourd’hui âgé de 99 ans, découvre le travail d’Henri Matisse. Alors qu’il est l’invité du Musée Matisse de Nice, où ses toiles entrent en résonance avec celles du Français, « M » publie chaque semaine une des œuvres de l’Américain tirées de cette sélection.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/16/au-musee-matisse-a-nice-les-uvres-de-l-americain-alex-katz-dialoguent-avec-celles-du-maitre-francais_6822213_4500055.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "Podcast : Charles de Gaulle, l’homme et le politique, au long sur France Inter",
-   "s": "Dans une série en deux volets, Philippe Collin revient sur la vie, l’œuvre et l’héritage de l’ancien président. Avec un certain nombre de partis pris bienvenus.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/15/podcast-charles-de-gaulle-l-homme-et-le-politique-au-long-sur-france-inter_6821879_3246.html",
+   "t": "Alexandre Tharaud, pianiste en quête de l’« esprit de prestidigitateur »",
+   "s": "L’interprète, distingué par trois Victoires de la musique classique, publie un album de pièces françaises, « Mémoire », qu’il interprétera vendredi 18 décembre à Lyon.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/16/alexandre-tharaud-pianiste-en-quete-de-l-esprit-de-prestidigitateur_6822212_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« Klaus Nomi. Chanteur du troisième type », sur Arte.tv : itinéraire d’une comète musicale queer",
-   "s": "Dans un récit bien ficelé, Thomas Boujut revient sur le phénomène pop qu’a incarné, au tournant des années 1970 et 1980, l’artiste allemand qui mêlait opéra et new wave.",
-   "m": "Tue, 15 Dec 2026",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/15/klaus-nomi-chanteur-du-troisieme-type-sur-arte-tv-itineraire-d-une-comete-musicale-queer_6821878_3246.html",
+   "t": "Avec « La bola negra », le cri d’amour de Javier Ambrossi et Javier Calvo : « Nous voulions montrer qu’un grand film de guerre pouvait être gay »",
+   "s": "Leur deuxième long-métrage, prix de la mise en scène à Cannes, fait un carton au box-office ibérique. Avec cette histoire d’amour homosexuelle pendant la guerre civile espagnole, les flamboyants réalisateurs espagnols mettent un peu de baume au cœur à l’Espagne progressiste, secouée par la montée de l’extrême droite aux élections législatives de novembre.",
+   "m": "Wed, 16 Dec 2026",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/16/avec-la-bola-negra-le-cri-d-amour-de-javier-ambrossi-et-javier-calvo-nous-voulions-montrer-qu-un-grand-film-de-guerre-pouvait-etre-gay_6818764_4500056.html",
    "cat": "Culture",
    "zone": "int"
   }
