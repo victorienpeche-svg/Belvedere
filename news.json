@@ -1,6 +1,38 @@
 {
- "genere_le": "01/01/2027 13:16 UTC",
+ "genere_le": "02/01/2027 11:49 UTC",
  "articles": [
+  {
+   "t": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+   "s": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+   "cat": "Politique",
+   "zone": "fr"
+  },
+  {
+   "t": "Présidentielle 2027 : les sondages prennent-ils trop de place ?",
+   "s": "A quatre mois de l’élection présidentielle, les études d’intentions de vote scandent chaque jour la campagne. Ont-elles déjà occupé une telle place ? Eléments de réponse dans ce podcast vidéo avec Julie Carriat, journaliste au « Monde », et Mathieu Gallard, directeur d’études chez Ipsos.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/podcasts/article/2027/01/02/presidentielle-2027-les-sondages-prennent-ils-trop-de-place_6827443_5463015.html",
+   "cat": "Politique",
+   "zone": "fr"
+  },
+  {
+   "t": "Les échecs du double quinquennat d’Emmanuel Macron",
+   "s": "Lors de ses derniers vœux depuis l’Elysée, jeudi, le chef de l’Etat a défendu son bilan. Mais ses réponses volontaristes à la pandémie de Covid-19 et à la guerre en Ukraine ne sauraient masquer ses nombreuses défaites, telles que la dégradation des comptes publics, son renoncement sur l’environnement ou la montée de l’extrême droite.",
+   "m": "Fri, 01 Jan 2027",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html",
+   "cat": "Politique",
+   "zone": "fr"
+  },
+  {
+   "t": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+   "s": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
+   "m": "Fri, 01 Jan 2027",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+   "cat": "Politique",
+   "zone": "fr"
+  },
   {
    "t": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
    "s": "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euros en un an.",
@@ -10,188 +42,188 @@
    "zone": "fr"
   },
   {
-   "t": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
-   "s": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
+   "t": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue l’« esprit de résistance »",
+   "s": "Le chef de l’Etat a prononcé, jeudi soir, ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
    "m": "Fri, 01 Jan 2027",
    "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
    "cat": "Politique",
    "zone": "fr"
   },
   {
-   "t": "VIDÉO | Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
-   "s": "Lors de son allocution, le chef de l’Etat a notamment évoqué les grandes crises que la France a traversées depuis son arrivée au pouvoir.",
-   "m": "Thu, 31 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/video/2026/12/31/video-v-ux-d-emmanuel-macron-les-principaux-extraits-de-son-allocution_6827017_823448.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
-   "s": "Le président a reconnu qu’il n’avait « pas tout réussi », évoquant la réforme des retraites, le redressement des comptes publics et l’indépendance de la France. « Le temps passera, l’histoire jugera » son bilan, a-t-il déclaré.",
-   "m": "Thu, 31 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
-   "s": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027, a annoncé Matignon, jeudi 31 décembre.",
-   "m": "Thu, 31 Dec 2026",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-   "s": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus brefs délais », selon l’institution.",
-   "m": "Thu, 31 Dec 2026",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-   "cat": "Politique",
-   "zone": "fr"
-  },
-  {
-   "t": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-   "s": "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
+   "t": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
+   "s": "Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
    "cat": "International",
    "zone": "int"
   },
   {
-   "t": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-   "s": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+   "t": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
+   "s": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs de missiles et de drones sur les pays de la région. Suivez les derniers développements après ces attaques.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
    "cat": "International",
    "zone": "int"
+  },
+  {
+   "t": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+   "s": "Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux Continent.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe",
+   "s": "A la fin de l’année 2026, les sociaux-démocrates n’étaient ainsi plus que trois autour de la table du Conseil des 27 chefs d’Etat et de gouvernement de l’UE. Un quart des gouvernements du Vieux Continent sont gérés par un attelage droite-extrême droite.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "Comment l’Europe fortifie ses frontières face à la Russie",
+   "s": "En 16 ans, l’Union européenne a multiplié les murs, clôtures et barbelés à ses frontières orientales.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/videos/video/2027/01/02/comment-l-europe-fortifie-ses-frontieres-face-a-la-russie_6827467_1669088.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "Israël : face à l’Iran, la première guerre de Gadi Eisenkot",
+   "s": "Israël est de nouveau plongé dans un « état d’urgence », après la nouvelle offensive menée contre Téhéran dans la nuit du 1ᵉʳ au 2 janvier. Cette fois-ci davantage portée par Washington, cette opération est le premier grand défi du nouveau premier ministre. Elle pourrait renforcer son autorité et lui offrir un répit face à la contestation de l’extrême droite dans la rue.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html",
+   "cat": "International",
+   "zone": "int"
+  },
+  {
+   "t": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+   "s": "Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux Continent.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+   "s": "Dans une tribune au « Monde » rédigée avant l’annonce de la nouvelle offensive américano-israélienne en Iran, l’économiste dit craindre que le rejet de Donald Trump aux élections de mi-mandat n’entraîne, en 2027, une paralysie politique aux Etats-Unis, ce qui pèserait sur l’économie mondiale. Selon lui, quatre crises menacent : blocage budgétaire, éclatement de la bulle de l’intelligence artificielle, escalade de la guerre en Iran ou ailleurs, et tensions avec la Chine.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+   "s": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+   "s": "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de la richesse créée par l’intelligence artificielle pourrait être envisagée.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+   "s": "Dans le but de rapprocher les revenus de deux conjoints après impôt, l’économiste propose, dans sa chronique au « Monde », de mettre en place un système de quotient conjugal égalitaire afin que chaque partenaire perçoive le même salaire net mensuel.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Le transfert sans frais, un atout-clé du PER à exploiter",
+   "s": "Passé cinq ans d’immobilisation, chaque plan d’épargne-retraite peut être échangé contre une formule plus compétitive sans rien payer. Une démarche éclairée s’impose toutefois pour profiter pleinement de cet atout concurrentiel.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/argent/article/2027/01/02/le-transfert-sans-frais-un-atout-cle-du-per-a-exploiter_6827450_1657007.html",
+   "cat": "Économie",
+   "zone": "int"
+  },
+  {
+   "t": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez",
+   "s": "« Ce drame nous rappelle les risques auxquels s’exposent nos sapeurs-pompiers pour protéger nos concitoyens », a insisté le ministre de l’intérieur.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+   "s": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+   "s": "Dans le but de rapprocher les revenus de deux conjoints après impôt, l’économiste propose, dans sa chronique au « Monde », de mettre en place un système de quotient conjugal égalitaire afin que chaque partenaire perçoive le même salaire net mensuel.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "En hébergement d’urgence, les durées de séjour s’allongent : « Je pensais rester ici six mois, et ça va faire trois ans »",
+   "s": "Une enquête associative, publiée samedi, montre que la durée médiane dans un centre dépasse deux ans. Les personnes sans papiers y sont surreprésentées : lenteurs administratives, durcissement législatif et saturation du logement social compliquent leur sortie.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/societe/article/2027/01/02/en-hebergement-d-urgence-les-durees-de-sejour-s-allongent-je-pensais-rester-ici-six-mois-et-ca-va-faire-trois-ans_6827452_3224.html",
+   "cat": "Société",
+   "zone": "fr"
+  },
+  {
+   "t": "A Lyon, l’hôpital de la Croix-Rousse instaure un parcours de soins spécifique pour les interruptions spontanées de grossesse",
+   "s": "Depuis juillet 2026, des patientes ayant subi une « fausse couche » sont reçues dans une consultation spécialisée, pour leur éviter un passage aux urgences en maternité. La prise en charge se fait dans un cadre plus adapté, avec un suivi psychologique proposé en milieu hospitalier.",
+   "m": "Fri, 01 Jan 2027",
+   "url": "https://www.lemonde.fr/sante/article/2027/01/01/a-lyon-l-hopital-de-la-croix-rousse-instaure-un-parcours-de-soins-specifique-pour-les-interruptions-spontanees-de-grossesse_6827311_1651302.html",
+   "cat": "Société",
+   "zone": "fr"
   },
   {
    "t": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
    "s": "Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.",
    "m": "Fri, 01 Jan 2027",
    "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "Secrétaire général de l’ONU, une mission impossible à la tête d’une institution « paralysée »",
-   "s": "« ONU, le multilatéralisme en crise » (1/5). Le mandat d’Antonio Guterres s’est achevé le 31 décembre 2026, sans que l’Assemblée générale des Nations unies, et de surcroît le Conseil de sécurité, parviennent à se mettre d’accord sur le nom de son successeur. Un symbole de l’impasse dans laquelle se trouve l’organisation.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/secretaire-general-de-l-onu-une-mission-impossible-a-la-tete-d-une-institution-paralysee_6827302_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
-   "s": "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
-   "s": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
-   "cat": "International",
-   "zone": "int"
-  },
-  {
-   "t": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-   "s": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-   "s": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027, face aux quotas d’importations concernant leurs voitures hybrides.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
-   "s": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-   "s": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Ce qui change le 1er janvier pour le budget des ménages",
-   "s": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
-   "s": "Plutôt que de taxer les robots ou la fortune, l’ancien ministre des finances grec propose, dans une tribune au « Monde », de récupérer directement des titres de ces entreprises au sein d’un fonds public afin de redistribuer un dividende universel aux citoyens.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html",
-   "cat": "Économie",
-   "zone": "int"
-  },
-  {
-   "t": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
-   "s": "Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
    "cat": "Société",
    "zone": "fr"
   },
   {
-   "t": "Adoption de la loi sur la protection de l’enfance : « Le placement n’est pas automatique en droit, il risque de le devenir en pratique »",
-   "s": "A la suite du vote en faveur du projet de loi par le Parlement, en décembre 2026, Luc Mounnière, médiateur près la cour d’appel de Paris, s’inquiète, dans une tribune au « Monde », de l’insuffisance des moyens d’investigation et du risque de décisions infondées.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/idees/article/2027/01/01/adoption-de-la-loi-sur-la-protection-de-l-enfance-le-placement-n-est-pas-automatique-en-droit-il-risque-de-le-devenir-en-pratique_6827300_3232.html",
-   "cat": "Société",
-   "zone": "fr"
+   "t": "Les émissions des influenceurs sont devenues le canal de communication favori des athlètes, à leurs risques et périls",
+   "s": "« Le sport sous influence (5/6) ». Depuis plusieurs années, les sportifs font des émissions des streameurs le lieu privilégié où s’exprimer sans crainte d’être contredits. Malgré ce cadre rassurant, certains ont tout de même pâti de propos non maîtrisés.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/sport/article/2027/01/02/les-emissions-des-influenceurs-sont-devenues-le-canal-de-communication-favori-des-athletes-a-leurs-risques-et-perils_6827470_3242.html",
+   "cat": "Sport",
+   "zone": "int"
   },
   {
-   "t": "EN DIRECT, tempête Eric : 52 000 foyers privés d’électricité dans le nord-ouest de la France",
-   "s": "La tempête, qui affectera plus des deux tiers de la France hexagonale vendredi, cause déjà de fortes rafales de vent, jusqu’à 140 km/h sur la pointe bretonne. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. Soixante-six départements sont placés en vigilance orange, les Landes et la Gironde en rouge pour pluie et inondation.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
-   "cat": "Société",
-   "zone": "fr"
+   "t": "Coupe du monde de biathlon : derrière Eric Perrot, les Français cherchent un second souffle",
+   "s": "Le bilan de l’équipe de France masculine en Coupe du monde reste bien maigre depuis le début de la saison, avec deux victoires signées Eric Perrot. Les féminines, quant à elles, sont au rendez-vous. A Pokljuka, en Slovénie, samedi et dimanche, les Bleus tenteront de retrouver leur allant.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/sport/article/2027/01/02/coupe-du-monde-de-biathlon-derriere-eric-perrot-les-francais-cherchent-un-second-souffle_6827461_3242.html",
+   "cat": "Sport",
+   "zone": "int"
   },
   {
-   "t": "Réduire le tabac en même temps que l’alcool, un duo gagnant",
-   "s": "Le Défi de janvier et le Dry January sont une invitation à faire une pause dans sa consommation d’alcool. Et, pour un plus grand bénéfice encore, l’occasion de réduire le tabac, le mélange des deux produits démultipliant leur nocivité.",
+   "t": "Quiz : avez-vous bien suivi l’année sportive 2026 ?",
+   "s": "Il n’y a pas que la Coupe du monde de football dans la vie. Trail, handball, lutte, badminton ou encore rugby, testez vos connaissances sur l’année sportive écoulée.",
    "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html",
-   "cat": "Société",
-   "zone": "fr"
+   "url": "https://www.lemonde.fr/sport/article/2027/01/01/quiz-avez-vous-bien-suivi-l-annee-sportive-2026_6827323_3242.html",
+   "cat": "Sport",
+   "zone": "int"
   },
   {
-   "t": "Féminicides : un nombre qui reste stable en 2026, les associations réclament de nouveaux moyens",
-   "s": "Au 31 décembre 2026, le collectif Féminicides par compagnon ou ex comptait 91 meurtres de femmes dans le cadre conjugal depuis le début de l’année. Stable par rapport aux deux années précédentes, ce nombre provisoire traduit l’essoufflement des politiques publiques mises en place en 2019.",
+   "t": "Quinze événements sportifs à ne pas manquer en 2027",
+   "s": "L’année 2026 a offert son lot de performances, 2027 ne devrait pas être en reste. Tour d’horizon des quinze rendez-vous sportifs phares de l’année.",
    "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/societe/article/2027/01/01/feminicides-un-nombre-qui-stagne-en-2026-les-associations-reclament-de-nouveaux-moyens_6827290_3224.html",
-   "cat": "Société",
-   "zone": "fr"
-  },
-  {
-   "t": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-   "s": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
-   "cat": "Société",
-   "zone": "fr"
+   "url": "https://www.lemonde.fr/sport/article/2027/01/01/quinze-evenements-sportifs-a-ne-pas-manquer-en-2027_6827310_3242.html",
+   "cat": "Sport",
+   "zone": "int"
   },
   {
    "t": "Quand l’US Open invite des influenceurs pour faire du tournoi un « Disneyland du tennis »",
@@ -210,35 +242,43 @@
    "zone": "int"
   },
   {
-   "t": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-   "s": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
-   "m": "Thu, 31 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
-   "cat": "Sport",
+   "t": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+   "s": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
+   "cat": "Planète",
    "zone": "int"
   },
   {
-   "t": "L’Hyrox, cette discipline qui mêle running et fitness, mise sur les réseaux sociaux de ses « pratiquants ambassadeurs » pour muscler son business",
-   "s": "« Le sport sous influence » (3/6). Le « running hybride » séduit un public toujours plus large, notamment grâce aux contenus associés en ligne. Fin octobre, la fédération internationale de triathlon a décidé de l’intégrer dans son giron, avec l’objectif assumé d’une « reconnaissance olympique ».",
-   "m": "Thu, 31 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/31/l-hyrox-cette-discipline-qui-mele-running-et-fitness-mise-sur-les-reseaux-sociaux-de-ses-pratiquants-ambassadeurs-pour-muscler-son-business_6826964_3242.html",
-   "cat": "Sport",
+   "t": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+   "s": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par la justice.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+   "cat": "Planète",
    "zone": "int"
   },
   {
-   "t": "Le gardien Diogenes, coéquipier de Neymar à Santos, tué dans un accident de bateau",
-   "s": "L’accident a eu lieu mardi à Buzios, station balnéaire huppée proche de Rio. D’après son agent, le joueur âgé de 25 ans s’est jeté à l’eau pour tenter de sauver son bébé, alors qu’il ne savait pas nager.",
-   "m": "Wed, 30 Dec 2026",
-   "url": "https://www.lemonde.fr/football/article/2026/12/30/le-gardien-diogenes-coequipier-de-neymar-a-santos-tue-dans-un-accident-de-bateau_6826643_1616938.html",
-   "cat": "Sport",
+   "t": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
+   "s": "Santé publique France a confirmé l’existence d’un cluster de tumeurs du cerveau dans les communes de Salindres et Rousson. Des habitants réclament une étude de biosurveillance.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
+   "cat": "Planète",
    "zone": "int"
   },
   {
-   "t": "Des terrains amateurs aux vestiaires des clubs professionnels, comment les youtubeurs ont conquis le monde du football",
-   "s": "« Le sport sous influence » (2/6). Forts de communautés qui se comptent parfois en millions d’abonnés, les créateurs de contenu développent un nouvel écosystème, à la croisée du sport, des médias et du marketing.",
-   "m": "Wed, 30 Dec 2026",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/30/des-terrains-amateurs-aux-vestiaires-des-clubs-professionnels-les-youtubeurs-ont-conquis-le-monde-du-football_6826550_3242.html",
-   "cat": "Sport",
+   "t": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+   "s": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle.",
+   "m": "Fri, 01 Jan 2027",
+   "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+   "cat": "Planète",
+   "zone": "int"
+  },
+  {
+   "t": "Tempête Eric : les images de son passage sur les côtes bretonnes",
+   "s": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
+   "m": "Fri, 01 Jan 2027",
+   "url": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
+   "cat": "Planète",
    "zone": "int"
   },
   {
@@ -250,90 +290,50 @@
    "zone": "int"
   },
   {
-   "t": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-   "s": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027, face aux quotas d’importations concernant leurs voitures hybrides.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
-   "s": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "EN DIRECT, tempête Eric : 52 000 foyers privés d’électricité dans le nord-ouest de la France",
-   "s": "La tempête, qui affectera plus des deux tiers de la France hexagonale vendredi, cause déjà de fortes rafales de vent, jusqu’à 140 km/h sur la pointe bretonne. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. Soixante-six départements sont placés en vigilance orange, les Landes et la Gironde en rouge pour pluie et inondation.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
-   "s": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Sécheresse : comment les sols et les cours d’eau de votre région ont-ils traversé la crise de 2026 ?",
-   "s": "« Le Monde » vous propose de visualiser les extrêmes hydrologiques rencontrés au cours de l’année 2026, caractérisée par le passage de crues d’ampleur à un étiage brutal et sévère.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/planete/article/2027/01/01/secheresse-comment-les-sols-et-les-cours-d-eau-de-votre-region-ont-ils-traverse-la-crise-de-2026_6827285_3244.html",
-   "cat": "Planète",
-   "zone": "int"
-  },
-  {
-   "t": "Musiques afro-caribéennes : nos coups de cœur de l’année 2026, par « Le jazz et la salsa »",
-   "s": "Cette année encore, le succès insolent de Bad Bunny a permis de mettre en lumière les musiques latines traditionnelles. « Le jazz et la salsa » vous propose dix albums publiés en 2026 qui témoignent de leur vitalité.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/le-jazz-et-la-salsa/article/2027/01/01/musiques-afro-caribeennes-nos-coups-de-c-ur-de-l-annee-2026-par-le-jazz-et-la-salsa_6827297_5324427.html",
+   "t": "Muriel Robin : « Je joue ma peau sur chaque réplique »",
+   "s": "Dans un entretien au « Monde », l’actrice et humoriste explique pourquoi, dans son nouveau spectacle, intitulé « Infiniment Robin », elle a décidé de parler d’elle sans chercher le rire à tout prix, et comment elle a choisi ses nouveaux personnages.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/culture/article/2027/01/02/muriel-robin-je-joue-ma-peau-sur-chaque-replique_6827456_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« Dans le cas de J. K. Rowling comme dans celui de Clint Eastwood, le public acclame leur œuvre et se fiche de leurs mots polémiques »",
-   "s": "Les polémiques autour de l’autrice de la saga « Harry Potter » et les prises de position de l’acteur de « L’Inspecteur Harry » n’ont pas empêché le succès de la nouvelle série autour du jeune sorcier ou les louanges qui ont suivi la mort du cinéaste américain, observe Michel Guerrin, rédacteur en chef au « Monde », dans sa chronique.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html",
+   "t": "Des ruines de Grozny aux bombes sur Beyrouth, les victimes oubliées du reporter de guerre Stanley Greene",
+   "s": "Mort en 2017 à l’âge de 68 ans, le reporter américain Stanley Greene est une légende du photojournalisme. Une vaste rétrospective lui est consacrée à Tours.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2027/01/02/des-ruines-de-grozny-aux-bombes-sur-beyrouth-les-victimes-oubliees-du-reporter-de-guerre-stanley-greene_6827449_4500055.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« Je regarde le monde à travers les fenêtres plutôt qu’à travers les écrans » : pour le musicien Jonny Greenwood, une beauté après l’autre",
-   "s": "Deux albums de l’Anglais ont marqué 2026, conçus avec les Israéliens Shye Ben Tzur et Dudu Tassa, autour de rythmes indiens et moyen-orientaux.",
-   "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/culture/article/2027/01/01/je-regarde-le-monde-a-travers-les-fenetres-plutot-qu-a-travers-les-ecrans-pour-le-musicien-jonny-greenwood-une-beaute-apres-l-autre_6827276_3246.html",
+   "t": "Nos conseils de documentaires à voir en replay : Mory Sacko, la « Justine » de Sade, Marcello Mastroianni…",
+   "s": "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé. Aujourd’hui, notamment, une relecture post-#MeToo de l’œuvre du marquis de Sade.",
+   "m": "Sat, 02 Jan 2027",
+   "url": "https://www.lemonde.fr/culture/article/2027/01/02/nos-conseils-de-documentaires-a-voir-en-replay-mory-sacko-la-justine-de-sade-marcello-mastroianni_6827441_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "La collectionnite, une manie bien ancrée en Belgique",
-   "s": "Dans le pays, ce sont surtout des individus qui ont investi dans l’art après 1945, pour des questions de prestige, d’intérêt financier ou de goût personnel, donnant naissance à de grandes collections privées et de nombreuses fondations.",
+   "t": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+   "s": "Los Lobos a atteint la célébrité mondiale à la fin des années 1980, notamment grâce à ce morceau, reprise entraînante d’une chanson traditionnelle mexicaine qui a fait danser plusieurs générations.",
    "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/culture/article/2027/01/01/la-collectionnite-une-manie-bien-ancree-en-belgique_6827243_3246.html",
+   "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "« Il se démarque de beaucoup d’autres comédiens, parce qu’il ne cesse d’emmagasiner de la vie » : Pio Marmaï, corps et âme",
-   "s": "A 42 ans, l’acteur nommé sept fois aux Césars est devenu l’un des chouchous des réalisateurs français. Policier reclus dans la série « Les Brumes », sur Netflix à partir du 25 février, père dépassé dans « Le mal est fait », de François Ozon, qui sortira le 10 mars, Pio Marmaï incarne un metteur en scène accro aux jeux d’argent dans « Le Joueur », d’Elie Wajeman, en salle le 6 janvier.",
+   "t": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
+   "s": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
    "m": "Fri, 01 Jan 2027",
-   "url": "https://www.lemonde.fr/m-le-mag/article/2027/01/01/il-se-demarque-de-beaucoup-d-autres-comediens-parce-qu-il-ne-cesse-d-emmagasiner-de-la-vie-pio-marmai-corps-et-ame_6827210_4500055.html",
+   "url": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html",
    "cat": "Culture",
    "zone": "int"
   },
   {
-   "t": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-   "s": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
-   "m": "Thu, 31 Dec 2026",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
+   "t": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
+   "s": "Chaque semaine, « L’Epoque » paie son coup. L’actrice originaire de La Courneuve, en Seine-Saint-Denis, revient sur son riche parcours depuis le début de sa carrière, à 13 ans. La prochaine étape : une pièce, « Hier encore », au théâtre dès le 28 janvier.",
+   "m": "Fri, 01 Jan 2027",
+   "url": "https://www.lemonde.fr/m-perso/article/2027/01/01/un-apero-avec-sabrina-ouazani-je-me-suis-toujours-battue-pour-sortir-des-cases_6827330_4497916.html",
    "cat": "Culture",
    "zone": "int"
   }
